@@ -1,6 +1,13 @@
 # java.lang.reflect.InaccessibleObjectException  
+## 简易处理方式  
 启动命令在`-jar`前面加上`--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED`  
 例如：
 ```cmd
 Java17目录\bin\java.exe --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED -jar powernukkitx-1.6.0.0-PNX-SNAPSHOT-shaded.jar
 ```
+## 完美解决  
+查看报错内容中如下部分：
+```
+module A does not "opens B" to unnamed module @C
+```
+在启动命令`-jar`前加上`--add-opens A/B=ALL-UNNAMED`即可，每个不同报错都要这么做
