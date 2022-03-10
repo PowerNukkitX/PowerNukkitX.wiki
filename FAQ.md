@@ -14,7 +14,7 @@ module A does not "opens B" to unnamed module @C
 
 示例：
 
-如果报错内容为：module `java.base does` not "opens `java.lang`" to unnamed module @?????? 那参数配置则为
+如果报错内容为：module `java.base` does not "opens `java.lang`" to unnamed module @?????? 那参数配置则为
 ```
 --add-opens java.base/java.lang=ALL-UNNAMED
 ```
